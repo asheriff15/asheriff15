@@ -8,7 +8,7 @@
 
 ## About Me
 
-- 🔐 **IT Network Analyst** on a Cybersecurity / Networks & Telecom team — SIEM alert triage, vulnerability scanning, identity and endpoint management
+- 🔐 **IT Security Analyst** on a Cybersecurity / Networks & Telecom team — SIEM alert triage, vulnerability scanning, identity and endpoint management
 - ☁️ Building hands-on **AWS and Azure** projects and documenting them end to end: build it, break it, fix it, write it up
 - 🎓 **B.A.S. Cybersecurity** @ George Mason University · **CompTIA Security+**
 - 🚀 Currently working through a **DevOps roadmap**: Linux → Docker → Terraform → CI/CD → Kubernetes
